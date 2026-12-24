@@ -1,0 +1,21 @@
+meter_id,reading_date,usage,usage_unit,city,notes,quality_flags
+M-1001,2026-11-01,412.5,kWh,Seattle,ok,
+M-1002,2026-11-01,388.0,kWh,Seattle,ok,outlier:usage
+M-1003,2026-11-01,401.0,kWh,Tacoma,converted,
+M-1004,2026-11-02,455.2,kWh,Bellevue,,missing_values
+M-1005,2026-11-02,,kWh,Seattle,missing reading,missing_values
+M-1006,2026-11-03,502.7,kWh,Redmond,ok,
+M-1007,2026-11-03,498.1,kWh,Redmond,spaces,
+M-1008,2026-11-04,512.0,kWh,Tacoma,,missing_values
+M-1009,2026-11-04,470.9,kWh,Seattle,,missing_values
+M-1010,2026-11-05,9999.0,kWh,Seattle,suspect spike,outlier:usage
+M-1011,2026-11-05,461.3,kWh,Bellevue,ok,
+M-1012,2026-11-06,444.8,kWh,Seattle,ok,
+M-1013,2026-11-06,430.0,kWh,,missing city,missing_values
+M-1014,2026-11-07,447.0,kWh,Redmond,ok,
+M-1015,2026-11-07,459.6,kWh,Tacoma,ok,
+M-1016,2026-11-08,475.2,kWh,Seattle,ok,
+M-1017,2026-11-08,481.0,kWh,Seattle,ok,
+M-1018,2026-11-09,466.4,kWh,Bellevue,ok,
+M-1019,2026-11-09,452.9,kWh,Seattle,ok,
+M-1020,2026-11-10,439.5,kWh,Tacoma,ok,
